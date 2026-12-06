@@ -1,0 +1,98 @@
+[
+  {
+    "type": "file",
+    "oid": "ed22569e153a812b27a6e476fe3267474f67eb5e",
+    "size": 23036046,
+    "lfs": {
+      "oid": "80b8bd252299b5838713d74b3affb0f8527f0e361f6e7f989f6842d1093090c0",
+      "size": 23036046,
+      "pointerSize": 133
+    },
+    "xetHash": "c56d44405b0735f76b4fa648dd9345fc0a1da880372c3dedcedb400a43fce441",
+    "path": "en/test-00000.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "e553f6fb8ffb777e223a5b52bd88a900e05bd8da",
+    "size": 14153038,
+    "lfs": {
+      "oid": "b73f0aeac31e434b565a377c8e384884a29528cf25edb92ff6edb4fac0a9f9f5",
+      "size": 14153038,
+      "pointerSize": 133
+    },
+    "xetHash": "074c190f941850d2f96358f18145d3d18926b5b2bf96e2e8622baa1ee356d693",
+    "path": "en/test-00001.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "bb3508b3875041a6228c14cf46e857a1a30cc716",
+    "size": 14350013,
+    "lfs": {
+      "oid": "12fd7880b480c73ad50f8af8dfbf6b53bb874bcb526bb8e0aff43950f9d60a18",
+      "size": 14350013,
+      "pointerSize": 133
+    },
+    "xetHash": "9cb220670d3a6b44c07b6f892bb8cb1bd77b31d0b7e3f744dc5ffcb57fd5b39a",
+    "path": "en/test-00002.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "8c208b7998a537b27651fe996cb4abf252560080",
+    "size": 14047077,
+    "lfs": {
+      "oid": "1ec6f999087795a204309bbbb7d21b45d881a889103d5869f9d35f65c3a6a82b",
+      "size": 14047077,
+      "pointerSize": 133
+    },
+    "xetHash": "6f38aa4af674f6050f1d1e0e70c34c1f282796963d9f43b026b98eeafcf3f589",
+    "path": "en/test-00003.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "13e900882f4e3090bb4ac0151a2e597372f6fba6",
+    "size": 32050118,
+    "lfs": {
+      "oid": "0a701ba902ac9d76e2a42de96eff950c4be0f5eec743bb22729efc91f01d5d30",
+      "size": 32050118,
+      "pointerSize": 133
+    },
+    "xetHash": "7117346f035aef1adc2f4aa04e5c638b0070960f4dabe57a5d9853b3e33c0bd0",
+    "path": "en/test-00004.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "14bf717c01f4e4e9d2ccf0a71ac889f096bde019",
+    "size": 60194999,
+    "lfs": {
+      "oid": "ef7f24d3a7f053d06b6c47950e94592b180bdfb20f4aba10ecd6ae8e89c84aed",
+      "size": 60194999,
+      "pointerSize": 133
+    },
+    "xetHash": "f54eb030966581e8fcd7a796584fe7313fc62cf20ceb76c83d416bc41bb49690",
+    "path": "en/test-00005.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "0c152b1f222c531ed8e8c67694bedaccbad538c3",
+    "size": 63108235,
+    "lfs": {
+      "oid": "c0b2983acacdd5fc19de121d4896bfdba306db2585c9ed246c26844715f0219c",
+      "size": 63108235,
+      "pointerSize": 133
+    },
+    "xetHash": "d0f363b7708d5d4d234d1f046408cfa04eb867af6ab758ca19a1155d3a32111f",
+    "path": "en/test-00006.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "bce512282626e5da6d73f9321752c417801db03d",
+    "size": 15824483,
+    "lfs": {
+      "oid": "2ec39f1acfe9f96d9f05aa015840cedf29e438342d4f4f0fba17639ffb5004a4",
+      "size": 15824483,
+      "pointerSize": 133
+    },
+    "xetHash": "6ea4026836147041c0e9d5196c9bcab3277be169376fbc7d4e58605db0258d49",
+    "path": "en/test-00007.parquet"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "examples": 1835,
+  "course_lstm": {
+    "early_rate": 0.06757493188010899,
+    "miss_rate": 0.5280653950953679,
+    "mae_ms": 90.95824250681198,
+    "positive_mean_latency_ms": 49.90515350877193,
+    "positive_latency_ms": {
+      "50": 50.15625,
+      "75": 74.796875,
+      "90": 89.75,
+      "99": 98.9375
+    },
+    "threshold": 0.9350788593292236
+  },
+  "end_only": {
+    "mae_ms": 50.227384196185284,
+    "end_before_target": 0
+  }
+}

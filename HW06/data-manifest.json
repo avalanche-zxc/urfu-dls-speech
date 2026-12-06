@@ -1,0 +1,170 @@
+[
+  {
+    "dataset": "train100",
+    "path": "train100/0000.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0000.parquet",
+    "bytes": 469629285,
+    "sha256": "3098c6e44d1d49f8c62bd123775f1c492bda2cabd80f3ee70fe7800572371401"
+  },
+  {
+    "dataset": "medical",
+    "path": "medical/test-00000.parquet",
+    "source_url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset/resolve/main/en/test-00000.parquet",
+    "bytes": 23036046,
+    "sha256": "80b8bd252299b5838713d74b3affb0f8527f0e361f6e7f989f6842d1093090c0"
+  },
+  {
+    "dataset": "medical",
+    "path": "medical/test-00001.parquet",
+    "source_url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset/resolve/main/en/test-00001.parquet",
+    "bytes": 14153038,
+    "sha256": "b73f0aeac31e434b565a377c8e384884a29528cf25edb92ff6edb4fac0a9f9f5"
+  },
+  {
+    "dataset": "medical",
+    "path": "medical/test-00002.parquet",
+    "source_url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset/resolve/main/en/test-00002.parquet",
+    "bytes": 14350013,
+    "sha256": "12fd7880b480c73ad50f8af8dfbf6b53bb874bcb526bb8e0aff43950f9d60a18"
+  },
+  {
+    "dataset": "medical",
+    "path": "medical/test-00003.parquet",
+    "source_url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset/resolve/main/en/test-00003.parquet",
+    "bytes": 14047077,
+    "sha256": "1ec6f999087795a204309bbbb7d21b45d881a889103d5869f9d35f65c3a6a82b"
+  },
+  {
+    "dataset": "medical",
+    "path": "medical/test-00004.parquet",
+    "source_url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset/resolve/main/en/test-00004.parquet",
+    "bytes": 32050118,
+    "sha256": "0a701ba902ac9d76e2a42de96eff950c4be0f5eec743bb22729efc91f01d5d30"
+  },
+  {
+    "dataset": "medical",
+    "path": "medical/test-00005.parquet",
+    "source_url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset/resolve/main/en/test-00005.parquet",
+    "bytes": 60194999,
+    "sha256": "ef7f24d3a7f053d06b6c47950e94592b180bdfb20f4aba10ecd6ae8e89c84aed"
+  },
+  {
+    "dataset": "medical",
+    "path": "medical/test-00006.parquet",
+    "source_url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset/resolve/main/en/test-00006.parquet",
+    "bytes": 63108235,
+    "sha256": "c0b2983acacdd5fc19de121d4896bfdba306db2585c9ed246c26844715f0219c"
+  },
+  {
+    "dataset": "medical",
+    "path": "medical/test-00007.parquet",
+    "source_url": "https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset/resolve/main/en/test-00007.parquet",
+    "bytes": 15824483,
+    "sha256": "2ec39f1acfe9f96d9f05aa015840cedf29e438342d4f4f0fba17639ffb5004a4"
+  },
+  {
+    "dataset": "dev",
+    "path": "dev/0000.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/validation/0000.parquet",
+    "bytes": 341833540,
+    "sha256": "c816e936fed8b83d5e3de28795bff1bcd3b46b3f1a5815bad4395d20186a9770"
+  },
+  {
+    "dataset": "test",
+    "path": "test/0000.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/test/0000.parquet",
+    "bytes": 350452636,
+    "sha256": "7113aa4c3cf963fb54697145719a7725f984c8836d1c494a554cbb9f1a017df0"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0001.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0001.parquet",
+    "bytes": 481204796,
+    "sha256": "011cb76e296b2650bab3ea54044c57d10293dadb05e9e96605b37c88e4bc89bd"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0002.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0002.parquet",
+    "bytes": 462830007,
+    "sha256": "b836ad8f9b43b2d303d81bc91201d6b0b10806ee4407c4ab06af9ddfa963bb99"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0003.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0003.parquet",
+    "bytes": 464400585,
+    "sha256": "f13450f202d20681ee89aab48a6b59f2dc36d5f7e1e9c36c59ba3cfae15d0049"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0004.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0004.parquet",
+    "bytes": 486747029,
+    "sha256": "89d08c9934fd32dc97147f3177392c1e734bb5d13c60c967523d0ba05397c5f6"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0005.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0005.parquet",
+    "bytes": 453059318,
+    "sha256": "fbc85ec6ddd6a0caced0e9978586f6b174392e68d09adc64a10a89679ecb713a"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0006.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0006.parquet",
+    "bytes": 460852251,
+    "sha256": "61cffc43952f370a65d0855e3260de4d81815fd02eac8b33f3c118fad8eebda8"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0007.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0007.parquet",
+    "bytes": 451701540,
+    "sha256": "cfb26522a7e15cc425714df94e874d347f5dbb3f603e348611989522d9833ca7"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0008.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0008.parquet",
+    "bytes": 464545879,
+    "sha256": "e41ba4f3ca0b0de4b83e343f9d6cf90418f7bb9c80ebf1a8e663d8f46e5f1c1e"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0009.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0009.parquet",
+    "bytes": 445148714,
+    "sha256": "ed130ea9bdaaf8d188eab0521cdd4b8aa5d507b0c3f8e8df5d90db2d10b4f5f1"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0010.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0010.parquet",
+    "bytes": 454357890,
+    "sha256": "a6feec58aaa6a7e4247deb3bc3f10fedbc2e6aec2840dda663dd9ecc808575fc"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0011.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0011.parquet",
+    "bytes": 432464858,
+    "sha256": "3196ef576660eb62055df0b1737c1e4866f1789176acc7d85a928aeb16b07f03"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0012.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0012.parquet",
+    "bytes": 456996471,
+    "sha256": "33b99d9a1e9ddcf411cad97379fb74d5e53c0a8b5846d6c2fe06fb1d87166bcf"
+  },
+  {
+    "dataset": "train100",
+    "path": "train100/0013.parquet",
+    "source_url": "https://huggingface.co/datasets/openslr/librispeech_asr/resolve/main/clean/train.100/0013.parquet",
+    "bytes": 449987968,
+    "sha256": "5d25b68b6600db0dcf975c1cae12e3892a2ade5358731a275a2358637c2c0bd0"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "reference": "NVIDIA/NeMo v2.5.0 actual MultiHeadAttention/RelPositionMultiHeadAttention class methods",
+  "source_file": "NeMo v2.5.0 · nemo/collections/asr/parts/submodules/multi_head_attention.py",
+  "checks": [
+    {
+      "length": 3,
+      "relative_attention_max_error": 0.0
+    },
+    {
+      "length": 11,
+      "relative_attention_max_error": 0.0
+    },
+    {
+      "length": 27,
+      "relative_attention_max_error": 0.0
+    }
+  ],
+  "boundary": "offline relative attention verified; full NeMo framework output not compared"
+}

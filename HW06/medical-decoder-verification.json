@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "ctc_prefix_max_error": 0.0,
+  "incremental_rnn_score_error": 2.384185791015625e-07,
+  "dosage_digits_preserved": true,
+  "spoken_number_check": true,
+  "legacy_medical_WER_warning": "Old normalize dropped numeric dosages; old diagnostic metrics are not final medical WER."
+}

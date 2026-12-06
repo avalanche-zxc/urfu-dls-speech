@@ -1,0 +1,96 @@
+{
+  "checkpoint_sha256": "7c3cc73d77105db56fd84549c6c82713dd6d4bfffc98f966160373b820c30a2f",
+  "checkpoint_epoch": 10,
+  "train_text_split": "train-clean-100",
+  "train_transcripts": 28539,
+  "tuned_split": "dev-clean",
+  "dev": {
+    "greedy": {
+      "utterances": 2703,
+      "word_errors": 26731,
+      "reference_words": 54402,
+      "wer": 0.49136061174221535
+    },
+    "beam": {
+      "utterances": 2703,
+      "word_errors": 26209,
+      "reference_words": 54402,
+      "wer": 0.48176537627293115
+    },
+    "ngram:0.0:0.0": {
+      "utterances": 2703,
+      "word_errors": 26209,
+      "reference_words": 54402,
+      "wer": 0.48176537627293115
+    },
+    "ngram:0.0:0.5": {
+      "utterances": 2703,
+      "word_errors": 26215,
+      "reference_words": 54402,
+      "wer": 0.4818756663357965
+    },
+    "ngram:0.25:0.0": {
+      "utterances": 2703,
+      "word_errors": 26554,
+      "reference_words": 54402,
+      "wer": 0.48810705488768796
+    },
+    "ngram:0.25:0.5": {
+      "utterances": 2703,
+      "word_errors": 26525,
+      "reference_words": 54402,
+      "wer": 0.4875739862505055
+    },
+    "ngram:0.5:0.0": {
+      "utterances": 2703,
+      "word_errors": 26705,
+      "reference_words": 54402,
+      "wer": 0.4908826881364656
+    },
+    "ngram:0.5:0.5": {
+      "utterances": 2703,
+      "word_errors": 26691,
+      "reference_words": 54402,
+      "wer": 0.49062534465644647
+    },
+    "ngram:1.0:0.0": {
+      "utterances": 2703,
+      "word_errors": 26811,
+      "reference_words": 54402,
+      "wer": 0.49283114591375315
+    },
+    "ngram:1.0:0.5": {
+      "utterances": 2703,
+      "word_errors": 26808,
+      "reference_words": 54402,
+      "wer": 0.4927760008823205
+    }
+  },
+  "selected": {
+    "alpha": 0.0,
+    "beta": 0.0
+  },
+  "decoder": "character CTC prefix beam with word trigram n-best rescoring",
+  "beam_size": 8,
+  "cpu_threads": 1,
+  "test": {
+    "greedy": {
+      "utterances": 2620,
+      "word_errors": 25609,
+      "reference_words": 52576,
+      "wer": 0.4870853621424224
+    },
+    "beam": {
+      "utterances": 2620,
+      "word_errors": 25084,
+      "reference_words": 52576,
+      "wer": 0.477099817407182
+    },
+    "ngram:0.0:0.0": {
+      "utterances": 2620,
+      "word_errors": 25084,
+      "reference_words": 52576,
+      "wer": 0.477099817407182
+    }
+  }
+}

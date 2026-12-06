@@ -1,0 +1,99 @@
+{
+  "clip": "LA_T_1138215",
+  "weights": {
+    "kind": "saved_checkpoint",
+    "checkpoint": "lcnn-epoch-02.pt",
+    "sha256": "fbc16ff8b7cd850156556459eee8e52b209fb94a036bbe0d76c3a79e0b9097df",
+    "epoch": 2
+  },
+  "libraries": {
+    "torch": "2.8.0+cpu",
+    "grad-cam": "1.5.5",
+    "captum": "0.9.0"
+  },
+  "source_labels": "ASVspoof 2019 LA bona-fide training utterance and its two VocV4 resyntheses",
+  "source_samples": [
+    55329,
+    55360,
+    55360
+  ],
+  "alignment": {
+    "hifigan": {
+      "delay_samples": 0,
+      "envelope_correlation": 0.9931375540503928,
+      "zero_delay_correlation": 0.9931375540503928
+    },
+    "waveglow": {
+      "delay_samples": 0,
+      "envelope_correlation": 0.9785477578319552,
+      "zero_delay_correlation": 0.9785477578319552
+    }
+  },
+  "aligned_samples": 55329,
+  "comparison_grid": [
+    257,
+    343
+  ],
+  "model_frames": 400,
+  "predicted": {
+    "original": {
+      "expected": "bonafide",
+      "predicted": "bonafide",
+      "correct": true,
+      "spoof_probability": 5.7334971643285826e-05
+    },
+    "hifigan": {
+      "expected": "spoof",
+      "predicted": "bonafide",
+      "correct": false,
+      "spoof_probability": 5.008881271351129e-05
+    },
+    "waveglow": {
+      "expected": "spoof",
+      "predicted": "spoof",
+      "correct": true,
+      "spoof_probability": 0.9999740123748779
+    }
+  },
+  "target_layer": "features.26 (MaxFeatureMap)",
+  "target": "spoof_logit - bonafide_logit",
+  "cutoff": "strictly above each map's 95th percentile; abs for Input x Gradient",
+  "comparisons": {
+    "hifigan": {
+      "reference_highlighted": 4408,
+      "reference_fraction": 0.050005104876859024,
+      "grad_cam": {
+        "iou": 0.029065016925411462,
+        "intersection": 249,
+        "union": 8567,
+        "highlighted": 4408,
+        "fraction": 0.050005104876859024
+      },
+      "input_x_gradient": {
+        "iou": 0.04158790170132325,
+        "intersection": 352,
+        "union": 8464,
+        "highlighted": 4408,
+        "fraction": 0.050005104876859024
+      }
+    },
+    "waveglow": {
+      "reference_highlighted": 340,
+      "reference_fraction": 0.003857018071264081,
+      "grad_cam": {
+        "iou": 0.0,
+        "intersection": 0,
+        "union": 4748,
+        "highlighted": 4408,
+        "fraction": 0.050005104876859024
+      },
+      "input_x_gradient": {
+        "iou": 0.00042140750105351877,
+        "intersection": 2,
+        "union": 4746,
+        "highlighted": 4408,
+        "fraction": 0.050005104876859024
+      }
+    }
+  }
+}

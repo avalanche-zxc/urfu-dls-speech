@@ -1,0 +1,14 @@
+[
+  {
+    "type": "file",
+    "oid": "044b5b05c84ec16949e752a61f0c972c558df39b",
+    "size": 350452636,
+    "lfs": {
+      "oid": "7113aa4c3cf963fb54697145719a7725f984c8836d1c494a554cbb9f1a017df0",
+      "size": 350452636,
+      "pointerSize": 134
+    },
+    "xetHash": "dd5d2035f32b6fe82bb83672b598a68575775d3b4b5b2accfa3343a76f0be96f",
+    "path": "clean/test/0000.parquet"
+  }
+]

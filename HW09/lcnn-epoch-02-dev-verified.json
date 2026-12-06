@@ -1,0 +1,28 @@
+{
+  "split": "dev",
+  "complete": true,
+  "checkpoint_epoch": 2,
+  "checkpoint_sha256": "fbc16ff8b7cd850156556459eee8e52b209fb94a036bbe0d76c3a79e0b9097df",
+  "expected_examples": 24844,
+  "protocol_sha256": "2fedaebf1ba3ae1a9bb7d3ec916804ac237b4eee063a27fa92e6549f03d129c7",
+  "score_csv_sha256": {
+    "bonafide": "a4e308b510727da0b43f86daa3c4349cc76bfe468f4861c41c29dfdbd137c877",
+    "spoof": "2b9e3d00eef53bdd8426745e4bd48d28b4b5608f9655cecc4ffc80f2327e3652"
+  },
+  "metrics_source": {
+    "url": "https://www.asvspoof.org/asvspoof2019/tDCF_python_v1.zip",
+    "archive_sha256": "0e60f66ac297cf6bd49539af5e7650d799e1aedb7b50496450aa12d4eb4adbaa",
+    "module_sha256": "93ea505282d329ed14537d977a74b2d1a25d161ac6767a16e0216a1a18391049"
+  },
+  "metrics": {
+    "examples": 24844,
+    "class_counts": {
+      "bonafide": 2548,
+      "spoof": 22296
+    },
+    "eer": 0.0,
+    "threshold": 0.1615336537361145,
+    "metric": "ASVspoof 2019 compute_eer",
+    "score": "bonafide_logit - spoof_logit"
+  }
+}

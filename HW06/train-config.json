@@ -1,0 +1,17 @@
+{
+  "mode": "full",
+  "dataset": "LibriSpeech train-clean-100",
+  "utterances_loaded": 28539,
+  "shards_loaded": 14,
+  "shards_expected": 14,
+  "epochs_planned": 10,
+  "batch_size": 8,
+  "model_width": 128,
+  "layers": 3,
+  "parameters": 1299197,
+  "custom_ctc_training": true,
+  "cpu_threads": 4,
+  "gpu_memory_fraction": 0.25,
+  "torch": "2.11.0+cu128",
+  "start_epoch": 8
+}

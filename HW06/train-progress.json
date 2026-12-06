@@ -1,0 +1,365 @@
+{
+  "mode": "full",
+  "dataset": "LibriSpeech train-clean-100",
+  "utterances_loaded": 28539,
+  "shards_loaded": 14,
+  "shards_expected": 14,
+  "epochs_planned": 10,
+  "batch_size": 8,
+  "model_width": 128,
+  "layers": 3,
+  "parameters": 1299197,
+  "custom_ctc_training": true,
+  "cpu_threads": 4,
+  "gpu_memory_fraction": 0.25,
+  "torch": "2.11.0+cu128",
+  "start_epoch": 8,
+  "stage": "training_and_test_complete",
+  "epochs_complete": 10,
+  "steps": 41583,
+  "elapsed_seconds": 6808.968999999983,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.698690834167025,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 220,
+        "reference_words": 266,
+        "wer": 0.8270676691729323,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HE WAS AN OF EVERD SPATE F MIED OINGTO THE BIGT HIS WIESACION PRENDICASSUP ON HIS IND TIE FEATIUR"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": " HO N AT O PANED THE MNY WHITH SH WULD NOT EG THE ATLY DO MAND OD THER OL BE TRBLE ID OI NOT MATE WAT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "ARS MOT BOCT THE LART MENTLY AVRINGING THIT HE PINS OF HE SIURATION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE O STIT BOT OF HIS MINGUR ULPASITIAN"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "A WOD TEPAERS TOK TA ATE"
+          }
+        ]
+      },
+      "epoch_seconds": 2609.4529999999995
+    },
+    {
+      "epoch": 2,
+      "loss": 1.1157801055219942,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 194,
+        "reference_words": 266,
+        "wer": 0.7293233082706767,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HO WS AN AFEVERNT STATE OF MINED OING TO THE BIT HIS WIE ACTION PREND TO CASS P ON HIS NTIE FEATURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": " HO D HAV TO PANERD THE MNY WHC HE OULD NOWBRAGOLALY TO MAND OR THER WIL BE TRUBLE IT I NOT MATER WHAT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HARS WHAD BAS THE FLARTD MENTILY EVRINGING THAT SHEPINE OF ISIURATION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE OLS T OTH OF HIS MAMINGORY ALP PISITIOAN"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "HA WID THE PAVERS TAL HA BADTET"
+          }
+        ]
+      },
+      "epoch_seconds": 63788.016
+    },
+    {
+      "epoch": 3,
+      "loss": 0.8567461767338317,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 173,
+        "reference_words": 266,
+        "wer": 0.650375939849624,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HIT WAS AN A FEVERNT STATE OF MIND OING TO THE BITE HIS WIFE ACTION FREAND DECASS UP ON HIS NTIRE FUCURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": "HO OD HAE O PAER THE MANY WHTH HE WOULD NOW REGULALY TO M AND OR THER WOULD BE TRUBLE IT ID NOT MATTERWHAT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HERSWOD BOCS THE LARD MENDILY ERIANGING THAT SHEF PINCE OF HISIURITION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE ALST THOGH OF HIS MAMINGIORAL PUSITHOAN"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "A WITH THE PAPERSTALK A BOUT EIT"
+          }
+        ]
+      },
+      "epoch_seconds": 2161.9070000000065
+    },
+    {
+      "epoch": 4,
+      "loss": 0.7080626669318953,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 145,
+        "reference_words": 266,
+        "wer": 0.5451127819548872,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HE WAS IN A FEVERN STATE OF MIND OING TO THE BITE HIS WIFE ACTION RETNG DOCASS UP ON HIS ENTIRE FUTURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": "HEU OLD HAVE TO PAER THE MNY WHCH SHE WOULD NOW REGULARLY TOMAND OR THER WOULD BE TRUBLE IT DID NOT MATTER WHAT HE DIAD"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HERS WOD BOCKSD THE FLARD MENDILY ERANGING THAT SHEF PINCE OF HISSIURATION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE ALSA TOUT OF HIS MAMIGORAL POSITION"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "A WILD THE PAPERSTALK ABUT IT"
+          }
+        ]
+      },
+      "epoch_seconds": 2435.265000000014
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6589789990536167,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 149,
+        "reference_words": 266,
+        "wer": 0.5601503759398496,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HE WAS AN A FEVERNT STAE F MIND OWING TO THE BITE HIS WIFE ACTION RETE DOCASS UP ON HIS NTIRE OFETURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": "YHE OULD HAVE TO PAY HER THE MNY WHICH SHE WOULD NO REGLARLY DOMAND OR TE WOULD BE TRUBLE IT ID NOT MATTER WHAT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HERS WHD BOCSD THE FLAR MENDILY EVRINGING THAT SHEF POINE OFHISIURITION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE ALSA THUG OFHIS MAMIGRIALP POSITION"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "I WILD THE PAPERSTALK ABUT IT"
+          }
+        ]
+      },
+      "epoch_seconds": 2704.1719999999914
+    },
+    {
+      "epoch": 6,
+      "loss": 0.602920184429785,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 146,
+        "reference_words": 266,
+        "wer": 0.5488721804511278,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HE WAS AN A FEVERET STATE OF MIND OWING TO THE BIKE HIS WIFE ACTION BREATIN DCASS UP ON HIS NTIRE FUTURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": "HU OLD HAVE TO PAER THE MNY WHC HE WOULD NOW REULARLY DOM MAND OR THERE WOULD BE TRUBLE IT DID NOT MATTER WHAT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HERS WOULD BOSS THE FLORD MENDILY ARANGING THAT SHE PINCE OF HISSIURATION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE ALSET THOUGT OF HIS MAMAERIAL POSITION"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "A WILD THE PEAPERSTALK ABUT IT"
+          }
+        ]
+      },
+      "epoch_seconds": 2696.8280000000086
+    },
+    {
+      "epoch": 7,
+      "loss": 0.5719939574365391,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 142,
+        "reference_words": 266,
+        "wer": 0.5338345864661654,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HE WAS IN A FEVERNT STAE OF MIND OWING TO THE BITE HIS WIFE SACTION RETEND DOCAS UP ON HIS NTIRE OFUTURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": "HE OULD HAVE TO PAYHER THE MONY WHICH SHE WOULD NOW REGLARLY DEMAND OR THER WOULD BETROUBLE IT ID NO MAT ER WHAT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HERS WUATD BOLED THE FLOR MENDALY EVRANGING THAT SHEF POINCE OFHISEURATION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE ALSET THUT OF HIS MAMIGRIALP POSITION"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "HI WILD THE PAPERS TALK ABOUT IT"
+          }
+        ]
+      },
+      "epoch_seconds": 3372.2969999999914
+    },
+    {
+      "epoch": 8,
+      "loss": 0.5644077278189195,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 134,
+        "reference_words": 266,
+        "wer": 0.5037593984962406,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HE WAS AN A FEVERNT STATE OF MIND OWING TO THE BITE HIS WIFE ACTION PRETTEND TO CAS UPON HIS NTIRE OFUTURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": "HE OLD HAVE TA PAT HER THE MNE WHICH SHE WOULD NOW REGULARLY DOMAND OR THERE WOULD BE TROUBLE IT ID NOT MATTER WHT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HERS WOUOD BOKED THE FLOR DMENTALY ERIANGIN THA CHIE POINCE OF I SETURITION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE ALS AT THOTH OF HIS MAMMARIAL POSITION"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "HA WOILD THE PAPERSTALK ABOUT I"
+          }
+        ]
+      },
+      "epoch_seconds": 3810.3910000000033
+    },
+    {
+      "epoch": 9,
+      "loss": 0.5235810791196577,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 132,
+        "reference_words": 266,
+        "wer": 0.49624060150375937,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HE WAS AN A FEVERED STATE OF MIND OWING TO THE BLITE HIS WIFE ACTION PREATEN TOCASS UP ON HIS N TIRE FUTURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": "WHEW OUD HAVE TO PA ER THE MNY WHICH SHE WOULD NOW REGULARLY TOMAND OR THERE WOULD BE TROUBLE IT DID NOT MAT ER WHAT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HERS WOOD BOXS THE FLOR MENTALY ARANGING THAT SHE POINCE OF HIS SUURATION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE ALSET TOAGH OF HIS MAMARIAL POSITION"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "HAT WILD THE PAPERS TALK ABOUT IT"
+          }
+        ]
+      },
+      "epoch_seconds": 3621.764999999985
+    },
+    {
+      "epoch": 10,
+      "loss": 0.5026878312129878,
+      "dev_16_diagnostic": {
+        "utterances": 16,
+        "word_errors": 137,
+        "reference_words": 266,
+        "wer": 0.5150375939849624,
+        "examples": [
+          {
+            "reference": "HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE",
+            "prediction": "HE WAS AN A FEVERED STAE OF MIND OWING TO THE BLITE HIS WIFE ACTION REATIND TO CAS UP ON HIS N TIRE FUTURE"
+          },
+          {
+            "reference": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+            "prediction": "HU WOLD HAVE TO AY E THE MONEY WHICH SHE OULD OW REGULARLY DEMMAND OR THER WOULD BETROUBLE IT ID NOT MATTER WHAT HE DID"
+          },
+          {
+            "reference": "HURSTWOOD WALKED THE FLOOR MENTALLY ARRANGING THE CHIEF POINTS OF HIS SITUATION",
+            "prediction": "HERS WOUAT WOALKED THE FLOR MENDALY ERANGING THA CSHEF POIENCE O HISEURATION"
+          },
+          {
+            "reference": "HE ALSO THOUGHT OF HIS MANAGERIAL POSITION",
+            "prediction": "HE ALSOT THATH OF HIS MANAGERIAL POSITION"
+          },
+          {
+            "reference": "HOW WOULD THE PAPERS TALK ABOUT IT",
+            "prediction": "IT WOID THE PAPERSTALK ABOUT IT"
+          }
+        ]
+      },
+      "epoch_seconds": 3186.6410000000033
+    }
+  ],
+  "test_started_at": "2026-11-02T20:38:25.401492+05:00",
+  "test_evaluation": {
+    "split": "test-clean",
+    "decoder": "greedy",
+    "metrics_file": "own-conformer-test.json",
+    "checkpoint_sha256": "7c3cc73d77105db56fd84549c6c82713dd6d4bfffc98f966160373b820c30a2f",
+    "finished_at": "2026-11-02T20:40:09.865613+05:00",
+    "utterances": 2620,
+    "word_errors": 25609,
+    "reference_words": 52576,
+    "wer": 0.4870853621424224
+  }
+}

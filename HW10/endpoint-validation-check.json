@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "early_rate": 0.05,
+    "miss_rate": 0.0326732673267327,
+    "mae_ms": 396.83168701606223,
+    "positive_mean_latency_ms": 346.1698843949533,
+    "positive_latency_ms": {
+      "50": 320.0000762939453,
+      "75": 420.0000762939453,
+      "90": 540.000057220459,
+      "99": 896.3999729156482
+    },
+    "examples": 2020,
+    "threshold": 0.9350788593292236,
+    "mean_latency_ms": 260.8910933343491,
+    "median_latency_ms": 320.0000047683716
+  },
+  "transformer": {
+    "early_rate": 0.05,
+    "miss_rate": 0.028217821782178243,
+    "mae_ms": 380.6633697878016,
+    "positive_mean_latency_ms": 337.5820780371924,
+    "positive_latency_ms": {
+      "50": 319.9999809265137,
+      "75": 420.0000286102295,
+      "90": 540.0000143051147,
+      "99": 920.0001544952393
+    },
+    "examples": 2020,
+    "threshold": 0.9500206112861633,
+    "mean_latency_ms": 260.7425784828639,
+    "median_latency_ms": 300.00009536743164,
+    "epoch": 5
+  },
+  "threshold_source": "validation after removing phantom EOF chunks",
+  "checkpoint_epoch_selected_on_original_validation": 5
+}

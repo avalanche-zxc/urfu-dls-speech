@@ -1,0 +1,72 @@
+{
+  "stage": "complete",
+  "epochs_complete": 10,
+  "epochs_planned": 10,
+  "train_unique_texts": 2650,
+  "validation_unique_texts": 674,
+  "train_windows": 8004,
+  "history": [
+    {
+      "epoch": 1,
+      "train_cross_entropy": 2.5856007704467605,
+      "validation_cross_entropy": 2.211533725383424,
+      "elapsed_seconds": 7.2810000000172295
+    },
+    {
+      "epoch": 2,
+      "train_cross_entropy": 2.0658973945122483,
+      "validation_cross_entropy": 1.9365440369932219,
+      "elapsed_seconds": 13.687000000005355
+    },
+    {
+      "epoch": 3,
+      "train_cross_entropy": 1.8533216618172403,
+      "validation_cross_entropy": 1.7724402227062057,
+      "elapsed_seconds": 19.54700000002049
+    },
+    {
+      "epoch": 4,
+      "train_cross_entropy": 1.7154677740006796,
+      "validation_cross_entropy": 1.6610065969206897,
+      "elapsed_seconds": 25.625
+    },
+    {
+      "epoch": 5,
+      "train_cross_entropy": 1.6128993622602676,
+      "validation_cross_entropy": 1.5744785052422103,
+      "elapsed_seconds": 32.14000000001397
+    },
+    {
+      "epoch": 6,
+      "train_cross_entropy": 1.5311281976050601,
+      "validation_cross_entropy": 1.5019137517233037,
+      "elapsed_seconds": 39.17200000002049
+    },
+    {
+      "epoch": 7,
+      "train_cross_entropy": 1.465206678062838,
+      "validation_cross_entropy": 1.4527484238358306,
+      "elapsed_seconds": 44.79700000002049
+    },
+    {
+      "epoch": 8,
+      "train_cross_entropy": 1.4095426641019166,
+      "validation_cross_entropy": 1.4078706809804649,
+      "elapsed_seconds": 50.812000000005355
+    },
+    {
+      "epoch": 9,
+      "train_cross_entropy": 1.3627978003678813,
+      "validation_cross_entropy": 1.371074738948682,
+      "elapsed_seconds": 57.25
+    },
+    {
+      "epoch": 10,
+      "train_cross_entropy": 1.3220229789839542,
+      "validation_cross_entropy": 1.3392459292661463,
+      "elapsed_seconds": 63.828000000008615
+    }
+  ],
+  "seconds": 63.844000000011874,
+  "peak_gpu_allocated_bytes": 66190848
+}

@@ -1,0 +1,220 @@
+{
+  "stage": "complete",
+  "config": {
+    "model": "nvidia/stt_en_conformer_ctc_large",
+    "revision": "5f18b90411b9fdfc9b52b8caf636f204491afb01",
+    "adapter": "nvidia_adapter.py",
+    "beam": 8,
+    "token_topk": 16,
+    "ngram_alpha": 0.5,
+    "rnn_alpha": 0.2,
+    "beta": 1.0,
+    "diagnostic_limit_per_split": 0,
+    "device": "cuda",
+    "lm": "spoken",
+    "primary_metric": "uppercase, punctuation removed, dosage digits retained",
+    "secondary_metric": "symmetric spoken number/unit/contraction normalization; fillers retained",
+    "reference_used_in_decoding": false
+  },
+  "utterances_complete": 6239,
+  "utterances_expected": 6239,
+  "elapsed_this_run_seconds": 938.9379999999946,
+  "totals": {
+    "medical_all/greedy/standard": {
+      "errors": 15782,
+      "words": 54720,
+      "utterances": 3619,
+      "wer": 0.2884137426900585
+    },
+    "medical_all/greedy/spoken": {
+      "errors": 12441,
+      "words": 58722,
+      "utterances": 3619,
+      "wer": 0.2118626749770103
+    },
+    "medical_all/beam/standard": {
+      "errors": 15816,
+      "words": 54720,
+      "utterances": 3619,
+      "wer": 0.28903508771929826
+    },
+    "medical_all/beam/spoken": {
+      "errors": 12451,
+      "words": 58722,
+      "utterances": 3619,
+      "wer": 0.21203296890432888
+    },
+    "medical_all/ngram/standard": {
+      "errors": 15749,
+      "words": 54720,
+      "utterances": 3619,
+      "wer": 0.2878106725146199
+    },
+    "medical_all/ngram/spoken": {
+      "errors": 14328,
+      "words": 58722,
+      "utterances": 3619,
+      "wer": 0.24399713906202106
+    },
+    "medical_all/rnn/standard": {
+      "errors": 15631,
+      "words": 54720,
+      "utterances": 3619,
+      "wer": 0.2856542397660819
+    },
+    "medical_all/rnn/spoken": {
+      "errors": 11391,
+      "words": 58722,
+      "utterances": 3619,
+      "wer": 0.19398181260856237
+    },
+    "medical_heldout_texts/greedy/standard": {
+      "errors": 3400,
+      "words": 11609,
+      "utterances": 740,
+      "wer": 0.29287621672840036
+    },
+    "medical_heldout_texts/greedy/spoken": {
+      "errors": 2679,
+      "words": 12507,
+      "utterances": 740,
+      "wer": 0.21420004797313505
+    },
+    "medical_heldout_texts/beam/standard": {
+      "errors": 3403,
+      "words": 11609,
+      "utterances": 740,
+      "wer": 0.2931346369196313
+    },
+    "medical_heldout_texts/beam/spoken": {
+      "errors": 2677,
+      "words": 12507,
+      "utterances": 740,
+      "wer": 0.21404013752298712
+    },
+    "medical_heldout_texts/ngram/standard": {
+      "errors": 3428,
+      "words": 11609,
+      "utterances": 740,
+      "wer": 0.2952881385132225
+    },
+    "medical_heldout_texts/ngram/spoken": {
+      "errors": 3097,
+      "words": 12507,
+      "utterances": 740,
+      "wer": 0.24762133205404974
+    },
+    "medical_heldout_texts/rnn/standard": {
+      "errors": 3403,
+      "words": 11609,
+      "utterances": 740,
+      "wer": 0.2931346369196313
+    },
+    "medical_heldout_texts/rnn/spoken": {
+      "errors": 2500,
+      "words": 12507,
+      "utterances": 740,
+      "wer": 0.19988806268489645
+    },
+    "medical_LM_training_texts/greedy/standard": {
+      "errors": 12382,
+      "words": 43111,
+      "utterances": 2879,
+      "wer": 0.2872120804435063
+    },
+    "medical_LM_training_texts/greedy/spoken": {
+      "errors": 9762,
+      "words": 46215,
+      "utterances": 2879,
+      "wer": 0.21123012009087958
+    },
+    "medical_LM_training_texts/beam/standard": {
+      "errors": 12413,
+      "words": 43111,
+      "utterances": 2879,
+      "wer": 0.2879311544617383
+    },
+    "medical_LM_training_texts/beam/spoken": {
+      "errors": 9774,
+      "words": 46215,
+      "utterances": 2879,
+      "wer": 0.21148977604673808
+    },
+    "medical_LM_training_texts/ngram/standard": {
+      "errors": 12321,
+      "words": 43111,
+      "utterances": 2879,
+      "wer": 0.28579712834311427
+    },
+    "medical_LM_training_texts/ngram/spoken": {
+      "errors": 11231,
+      "words": 46215,
+      "utterances": 2879,
+      "wer": 0.24301633668722275
+    },
+    "medical_LM_training_texts/rnn/standard": {
+      "errors": 12228,
+      "words": 43111,
+      "utterances": 2879,
+      "wer": 0.2836399062884183
+    },
+    "medical_LM_training_texts/rnn/spoken": {
+      "errors": 8891,
+      "words": 46215,
+      "utterances": 2879,
+      "wer": 0.1923834252948177
+    },
+    "test_all/greedy/standard": {
+      "errors": 1134,
+      "words": 52576,
+      "utterances": 2620,
+      "wer": 0.021568776628119294
+    },
+    "test_all/greedy/spoken": {
+      "errors": 1127,
+      "words": 52700,
+      "utterances": 2620,
+      "wer": 0.021385199240986717
+    },
+    "test_all/beam/standard": {
+      "errors": 1124,
+      "words": 52576,
+      "utterances": 2620,
+      "wer": 0.021378575776019478
+    },
+    "test_all/beam/spoken": {
+      "errors": 1117,
+      "words": 52700,
+      "utterances": 2620,
+      "wer": 0.021195445920303604
+    },
+    "test_all/ngram/standard": {
+      "errors": 1574,
+      "words": 52576,
+      "utterances": 2620,
+      "wer": 0.02993761412051126
+    },
+    "test_all/ngram/spoken": {
+      "errors": 1556,
+      "words": 52700,
+      "utterances": 2620,
+      "wer": 0.02952561669829222
+    },
+    "test_all/rnn/standard": {
+      "errors": 1159,
+      "words": 52576,
+      "utterances": 2620,
+      "wer": 0.022044278758368837
+    },
+    "test_all/rnn/spoken": {
+      "errors": 1137,
+      "words": 52700,
+      "utterances": 2620,
+      "wer": 0.02157495256166983
+    }
+  },
+  "chunked_utterances": 0,
+  "reference_used_in_decoding": false,
+  "official_course_percent": null,
+  "elearn_submitted": false
+}
