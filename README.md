@@ -32,6 +32,12 @@
 
 Собрал код для обучения на четырёх наборах записей и проверил его на искусственных примерах. Для прогона на данных курса нужен архив `dls.tar.gz`.
 
+Сообщение Google Drive при скачивании архива
+
+> Sorry, you can't view or download this file at this time.
+>
+> Too many users have viewed or downloaded this file recently. Please try accessing the file again later. If the file you are trying to access is particularly large or is shared with many people, it may take up to 24 hours to be able to view or download the file. If you still can't access a file after 24 hours, contact your domain administrator.
+
 ## [HW12. Вопросы к аудиозаписи](HW12/)
 
 Подключил аудио к языковой модели. После 25 эпох на шести учебных примерах значение функции потерь составило 0,107. Отдельно проверил готовую модель курса на вопросах по психологии из MMLU-Speech. Получилось 276 верных ответов из 550 (50,18%).
