@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-12-01T01:15:01.627789+05:00",
+  "scope": "tiny WhisperEncoder and Qwen3 with random weights; six synthetic mel inputs; one CPU thread",
+  "real_course_training_started": false,
+  "cases": [
+    {
+      "llm_dtype": "torch.float32",
+      "six_feature_fingerprints": [
+        "8c3f9724b07cd641e566603e1b3b2ee8b21ea65996b143d6ee14d58c5379893f",
+        "dce7ad1975a57d5dba8aaafe94724b639f084d6034093b331818d2b6e1dd211b",
+        "f32bff9490357b01ce8f68d62d8a32ece90172a6936a5da8dcb3a3683fa8b5e9",
+        "979f7c043e90e583ea675fa14a2dcaff2d4c04818a1631590f415ce036fd3a9e",
+        "34729fbf5dbf6c19f572121c19a6f3eade858b4b3e3b6af265b55333ce964b1d",
+        "fe1d1023d8616afe17dca4604e33eb9f6cfa1b1e7e1209032bbbd9e34e517421"
+      ],
+      "features_bitwise_equal": true,
+      "losses_bitwise_equal": true,
+      "adapter_gradients_bitwise_equal": true,
+      "adapter_after_two_epochs_bitwise_equal": true,
+      "losses": [
+        3.4069401820500693,
+        3.404764970143636,
+        3.4030367136001587
+      ],
+      "whisper_calls_raw": 30,
+      "whisper_calls_cached": 6,
+      "normal_generation_and_scoring_use_raw_audio": true,
+      "rejects_changed_feature_fingerprint": true,
+      "rejects_encoder_in_train_mode": true
+    },
+    {
+      "llm_dtype": "torch.bfloat16",
+      "six_feature_fingerprints": [
+        "8c3f9724b07cd641e566603e1b3b2ee8b21ea65996b143d6ee14d58c5379893f",
+        "dce7ad1975a57d5dba8aaafe94724b639f084d6034093b331818d2b6e1dd211b",
+        "f32bff9490357b01ce8f68d62d8a32ece90172a6936a5da8dcb3a3683fa8b5e9",
+        "979f7c043e90e583ea675fa14a2dcaff2d4c04818a1631590f415ce036fd3a9e",
+        "34729fbf5dbf6c19f572121c19a6f3eade858b4b3e3b6af265b55333ce964b1d",
+        "fe1d1023d8616afe17dca4604e33eb9f6cfa1b1e7e1209032bbbd9e34e517421"
+      ],
+      "features_bitwise_equal": true,
+      "losses_bitwise_equal": true,
+      "adapter_gradients_bitwise_equal": true,
+      "adapter_after_two_epochs_bitwise_equal": true,
+      "losses": [
+        3.406945506731669,
+        3.404648184776306,
+        3.403043031692505
+      ],
+      "whisper_calls_raw": 30,
+      "whisper_calls_cached": 6,
+      "normal_generation_and_scoring_use_raw_audio": true,
+      "rejects_changed_feature_fingerprint": true,
+      "rejects_encoder_in_train_mode": true
+    }
+  ],
+  "source_sha256": {
+    "audio_model.py": "02296fe5e785fa1c41f0dcf2affa4a3d357ad1c8816c58bc0650402fb97d58a5",
+    "overfit_adapter.py": "1fcca5fce6a097e4a4a6f65b65026e0e009864f2afe4b05ea73f91825a1451cc"
+  }
+}

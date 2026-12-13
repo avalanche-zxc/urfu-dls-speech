@@ -1,0 +1,15 @@
+{
+  "verified_at": "2026-12-12T18:03:44.944422+05:00",
+  "source_sha256": "b940904e11306e4b00276e342fe877f73ae37d8f30a4143b4f2c1f02930c49c8",
+  "destination_sha256": "531154a541207350f8224a494e60a977695d75ddaa3c5b06e3a009ec5e259e55",
+  "completed_epoch": 22,
+  "next_epoch": 23,
+  "previous_limit": 22,
+  "new_limit": 26,
+  "all_other_checkpoint_fields_equal": true,
+  "changed_fields": [
+    "report.checkpoint_path",
+    "report.continuation.epoch_limit"
+  ],
+  "source_final_report_sha256": "b70ea4cd57554187f573b04e1f61eb0dc0421a92558165dbbb557c0c05dd0374"
+}

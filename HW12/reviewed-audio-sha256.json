@@ -1,0 +1,10 @@
+{
+  "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-xtts/wavs/211-122425-0036.wav": "d335219179c0261c7fbd2373171ccbe3982d85eeff3ef4c03aecf5022bf497ab",
+  "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-xtts/wavs/211-122425-0054.wav": "a4962f4f7448492e9e33f18fa5c01ad546386a177f5056f6ce720a8eb7dc4cb0",
+  "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-xtts/wavs/211-122425-0071.wav": "8b2df5bdffe6fa500bf32cd151f40d44a74a6af0db6b5717260b09de25752165",
+  "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/d3389a97a5662a838a11587a.flac": "d3389a97a5662a838a11587a7f31b774e063e1dc5449d0e7ba3de7e072f63cf9",
+  "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/936f8d9f73d6a6c4318e690a.flac": "936f8d9f73d6a6c4318e690a4c04e2ccbfc62867395c328f04d00d5895a8cef4",
+  "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/e92177ff0b443a9352b55a64.flac": "e92177ff0b443a9352b55a642b8696a0c0f120200401e851dd6e524bd40e835f",
+  "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/390f168239a7b328a8ce904a.flac": "390f168239a7b328a8ce904a7f67b938efc64b9b6934a72395e7c267d7bc170a",
+  "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/c5f5c3f9d4b8db6723e8a4d6.flac": "c5f5c3f9d4b8db6723e8a4d6a7b47653d1a409a9ca4e3231e32f00f2027c8624"
+}

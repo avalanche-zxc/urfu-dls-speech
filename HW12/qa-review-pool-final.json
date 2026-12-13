@@ -1,0 +1,329 @@
+{
+  "prior_review": ".codex/audit/status-refresh-2026-11-29/t54-semantic-qa-pool-first-12.json",
+  "pool_reviewed": 24,
+  "accepted_pool_indices": [
+    2,
+    5,
+    14,
+    23,
+    24
+  ],
+  "accepted_from_previous_pass": 3,
+  "accepted_total": 8,
+  "active_experiment_dataset": "overfit-reviewed-six.json",
+  "active_experiment_dataset_sha256": "e931fe05878793e8da50fa50ad8e00925d13e4d0f6697812f98b992f88a08738",
+  "decisions": [
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/319c1611d8acabd4f74e3cfc.flac",
+      "transcript": "FOR WHAT REASON BECAUSE THEY WOULD NOT SPEND MONEY SO GUILTILY ACQUIRED",
+      "question": "What reason did the characters not spend money so guiltily acquire?",
+      "answer": "guiltily acquired",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 1,
+      "accepted": false,
+      "reason": "Ответ описывает происхождение денег. Причина отказа их тратить из ответа не следует."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/d3389a97a5662a838a11587a.flac",
+      "transcript": "HE PUT AN ARROW THROUGH IT AND IT TURNED A SOMERSAULT AND FELL OVER DEAD",
+      "question": "What object did he put through?",
+      "answer": "arrow",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 2,
+      "accepted": true,
+      "reason": "В отрывке он пустил стрелу. Ответ называет предмет."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/822d238f14c086733b8e7d72.flac",
+      "transcript": "YOU DON'T SEEM TO HAVE UNDERSTOOD THAT SIGN IN THE FIRST PLACE IT WAS NOT FARMER GREEN BUT HIS SON JOHNNIE WHO NAILED IT TO THE TREE",
+      "question": "What action did the person take that led to the sign being nailed to the tree?",
+      "answer": "sign in",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 3,
+      "accepted": false,
+      "reason": "Ответ sign in обрывает предложение и не описывает действие. Табличку прибил Джонни."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/c7f59a31a2a5486b27616295.flac",
+      "transcript": "RIQUET WITH THE TUFT CINDERELLA AND LITTLE THUMB EIGHT STORIES IN ALL ON THE COVER OF THE BOOK WAS DEPICTED AN OLD LADY HOLDING IN HER HAND A DISTAFF",
+      "question": "What action did the old lady perform in the book depicted on the cover?",
+      "answer": "distaff",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 4,
+      "accepted": false,
+      "reason": "Спрошено о действии. Distaff — предмет в руке."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/936f8d9f73d6a6c4318e690a.flac",
+      "transcript": "AT LAST I THINK IT WAS ON THE THIRD NIGHT THE DOCTOR AND I WERE STROLLING ON THE SHOULDER OF THE HILL WHERE IT OVERLOOKS THE LOWLANDS OF THE ISLE",
+      "question": "What action did the doctor take on the third night?",
+      "answer": "the doctor and i were strolling on the shoulder of the hill",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 5,
+      "accepted": true,
+      "reason": "Вопрос и ответ соответствуют прогулке доктора по склону холма."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/090ec4481e64681edd1a1fd2.flac",
+      "transcript": "YOU IS NOW TWENTY THREE YEARS OLD AN NO MORE DUS YOU HEAR DAT YES RESPONDED TOBY",
+      "question": "What is the name of the person who responded to the statement?",
+      "answer": "twenty three years old",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 6,
+      "accepted": false,
+      "reason": "На утверждение ответил Тоби. Возраст не отвечает на вопрос об имени."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/117dc9fd684cdd099c5b70a7.flac",
+      "transcript": "WHEN CLOUDS FLOAT BY THE MOON IT IS AS IF BOTH CLOUDS AND MOON AND WE OURSELVES SHARED IN THE MOTION IN THE EXTRAORDINARY CASE OF AMNESIA",
+      "question": "What action, person, place, or object is shared in the extraordinary case of amnesia?",
+      "answer": "shared in the motion",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 7,
+      "accepted": false,
+      "reason": "Вопрос связывает совместное движение с амнезией без основания в записи."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/7b47512788f3639d6ebc15b0.flac",
+      "transcript": "SHE DROPPED HER HEAD ON HIS BREAST AND BURST INTO TEARS AND SOBS WHY ELSIE MY OWN DARLING WHAT AILS YOU HE ASKED IN GREAT SURPRISE",
+      "question": "What action did she take that led to her bursting into tears and sobs?",
+      "answer": "She dropped her head on his breast.",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 8,
+      "accepted": false,
+      "reason": "В записи женщина опускает голову и плачет. Вопрос утверждает причинную связь."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/b699ccd06beafaa9b5c0fed2.flac",
+      "transcript": "THE PLACE HOWEVER MUFFLED IN CONVENIENCE AND DECORUM CONSTANTLY HUMMED FOR HIM WITH THAT THICK IRONY",
+      "question": "What action or object did the place hum with that thick irony?",
+      "answer": "convenience",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 9,
+      "accepted": false,
+      "reason": "Ответ convenience взят из другого оборота. В тексте место гудело от густой иронии."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/df05c22b0bab8a10ae82f404.flac",
+      "transcript": "HE BEGAN TO SPEAK TO HIM ASKING FROM WHAT VILLAGE HE CAME BUT THE CHECHEN SCARCELY GIVING HIM A GLANCE SPAT CONTEMPTUOUSLY AND TURNED AWAY",
+      "question": "What action did the chechen take when he spoke to the person?",
+      "answer": "spat contemptuously",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 10,
+      "accepted": false,
+      "reason": "Вопрос приписывает речь чеченцу, но с ним заговорил другой участник."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/4f397b20701572807a1b54c4.flac",
+      "transcript": "IF THE WOOD SMOKED IN THE BEDROOM FIREPLACE MISSUS DAVILOW WHOSE OWN WEAK EYES SUFFERED MUCH FROM THIS INCONVENIENCE SPOKE APOLOGETICALLY OF IT TO GWENDOLEN",
+      "question": "What did Gwendolen speak apologetically of to Miss Davor?",
+      "answer": "missus",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 11,
+      "accepted": false,
+      "reason": "Перепутаны собеседницы. Миссис Дэвило говорила с Гвендолен о дыме из камина."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/ffc8bed588ff5cbb5bfb20a9.flac",
+      "transcript": "AND HER ASTONISHMENT WAS CONSEQUENTLY SO GREAT AS TO OVERCOME AT FIRST THE BOUNDS OF DECORUM AND SHE COULD NOT HELP CRYING OUT ENGAGED TO MISTER COLLINS",
+      "question": "What did the person do that caused her astonishment?",
+      "answer": "engaged to mister collins",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 12,
+      "accepted": false,
+      "reason": "Реплика о помолвке следует за удивлением, но из отрывка неясно, кто совершил действие, о котором спрашивают."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/59b1215de45077c7657bbde6.flac",
+      "transcript": "MARGARET'S MANNER HAD AN EXTRA TINGE OF COLDNESS IN IT WHEN SHE NEXT SPOKE YOU HAVE GOOD CONCERTS HERE I BELIEVE",
+      "question": "What was Margaret's manner like when she spoke to you?",
+      "answer": "coldness",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 13,
+      "accepted": false,
+      "reason": "Речь Маргарет описана как холодная, но вопрос вводит неустановленного адресата."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/e92177ff0b443a9352b55a64.flac",
+      "transcript": "AFTER THAT THE HEN HOUSE STOOD EMPTY AND THE WOMAN HAD TO THROW AWAY CHICKEN FEED EVERY DAY AT A DEAD LOSS OF PERHAPS A SHAVE AND A HALF",
+      "question": "What action did the woman take to deal with the chicken feed?",
+      "answer": "throw away chicken feed every day at a dead loss of perhaps a shave and a half",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 14,
+      "accepted": true,
+      "reason": "Женщина ежедневно выбрасывала корм. Ответ дословный, хотя содержит несущественную деталь о потере."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/0e9983facb84ade095efe7cc.flac",
+      "transcript": "THE SIGN DOESN'T MEAN THAT HUNTING AND FISHING ARE TO BE STOPPED IT MEANS THAT NO ONE BUT JOHNNIE GREEN IS GOING TO HUNT AND FISH IN THIS NEIGHBORHOOD",
+      "question": "What is the name of the person who is not going to hunt and fish in the neighborhood?",
+      "answer": "Johnnie",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 15,
+      "accepted": false,
+      "reason": "Вопрос меняет смысл запрета: только Джонни Грин будет охотиться и рыбачить."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/6fcfc74ab2f79abde8010f48.flac",
+      "transcript": "HE ASKED ME TO LIE IN AMBUSH BY THE ROAD WHERE THEY COME DOWN FROM THE MOUNTAINS SHALL WE GO TOGETHER I'LL NOT BETRAY YOU",
+      "question": "What action did the speaker take by the road where they come down from the mountains?",
+      "answer": "lie in ambush",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 16,
+      "accepted": false,
+      "reason": "Говорящего попросили устроить засаду; выполнение действия в отрывке не подтверждается."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/3c70a36f8d5020f58cd7f2fc.flac",
+      "transcript": "BANANAS AND TOBACCO IN THE PLANTATION DISTRICT RECLAIMED FROM THE INSURRECTOS YOU COULD SEE IT ALL THERE IN THE PICTURES",
+      "question": "What action did the plantation district take to reclaim from the insurrectos?",
+      "answer": "reclaimed from the insurrectos",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 17,
+      "accepted": false,
+      "reason": "Район описан как отбитый у повстанцев. Вопрос назначает сам район исполнителем действия."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/1312c98b46afd8b01f9e4ae6.flac",
+      "transcript": "THE WHOLE FAMILY IN SHORT WERE PROPERLY OVERJOYED ON THE OCCASION THE YOUNGER GIRLS FORMED HOPES OF COMING OUT A YEAR OR TWO SOONER THAN THEY MIGHT OTHERWISE HAVE DONE",
+      "question": "What action did the younger girls take to hope they would come out a year or two sooner than they might otherwise have done?",
+      "answer": "the younger girls formed hopes",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 18,
+      "accepted": false,
+      "reason": "Вопрос уже говорит, что девушки надеялись. Ответ повторяет этот факт и не называет отдельного действия."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/6dd79de894d0e867cb46328b.flac",
+      "transcript": "I THINK YOU'RE BEASTLY WELL THE GLEE CLUB WAS LAST THURSDAY NIGHT",
+      "question": "What action did the glee club take last Thursday night?",
+      "answer": "beastly",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 19,
+      "accepted": false,
+      "reason": "Beastly характеризует собеседника. Действие клуба не названо."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/2443b70a438c66fd3401fea1.flac",
+      "transcript": "IN THE SCHOOL ROOM HER QUICK MIND HAD TAKEN READILY THAT STRONG STARCH OF UNEXPLAINED RULES AND DISCONNECTED FACTS WHICH SAVES IGNORANCE FROM ANY PAINFUL SENSE OF LIMPNESS",
+      "question": "What object did her quick mind take readily from the school room?",
+      "answer": "starch",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 20,
+      "accepted": false,
+      "reason": "Starch входит в образное сравнение правил с крахмалом, а вопрос представляет его буквальным предметом."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/102d7e331842153343853b4a.flac",
+      "transcript": "IT'S ALL PETER'S FAULT SAID FELICITY I DO THINK HE MIGHT HAVE HAD MORE SENSE THAN TO TAKE A CLOCK STRIKING FOR A BELL RINGING",
+      "question": "What action did Peter take that Felicity believes is all his fault?",
+      "answer": "PETER'S FAULT",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 21,
+      "accepted": false,
+      "reason": "Ответ повторяет обвинение. Фелисити говорит, что Питер перепутал бой часов со звоном колокола."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/3d308168068185e1a8b67ba9.flac",
+      "transcript": "TWENTY MORE WHO WERE REALLY DEAD OF THE PLAGUE IN THAT PARISH BUT HAD BEEN SET DOWN OF THE SPOTTED FEVER OR OTHER DISTEMPERS BESIDES OTHERS CONCEALED",
+      "question": "What action did the parish priest take to conceal the deaths of the plague victims?",
+      "answer": "concealed",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 22,
+      "accepted": false,
+      "reason": "Отрывок не называет священника и не сообщает, кто скрыл причины смерти."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/390f168239a7b328a8ce904a.flac",
+      "transcript": "AND LITTLE BOY BLUE IN SIXTEEN NINETY SEVEN CHARLES PERRAULT PUBLISHED IN FRANCE",
+      "question": "What action did Charles Perrault take in sixteen ninety seven?",
+      "answer": "charles perrault published in france",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 23,
+      "accepted": true,
+      "reason": "В 1697 году Шарль Перро опубликовал материал во Франции. Расшифровка не уточняет, какой именно материал; ответ этого и не добавляет."
+    },
+    {
+      "audio_path": "${URFU_LOCAL_ROOT}/datasets/ai/dls-speech-audiollm-qa/c5f5c3f9d4b8db6723e8a4d6.flac",
+      "transcript": "HER HOME SUCCEEDED SO WELL THAT THREE YEARS AFTER ITS COMMENCEMENT MISS CAVELL STARTED ALSO A TRAINING SCHOOL FOR NURSES SHE WAS POPULAR EVERYWHERE IN THE BELGIAN CAPITAL",
+      "question": "What action did miss cavell take after her home succeeded well?",
+      "answer": "training school for nurses",
+      "generator": {
+        "model": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "index": 24,
+      "accepted": true,
+      "reason": "Кавелл открыла школу для подготовки медсестёр. Неизменённый ответ называет школу; действие «открыла» восстанавливается по вопросу и расшифровке."
+    }
+  ]
+}

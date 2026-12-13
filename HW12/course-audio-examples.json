@@ -1,0 +1,14 @@
+[
+  {
+    "filename": "gagarin_eng.mp3",
+    "source": "https://drive.google.com/uc?id=18-9If-0WZH0cPZ9MpQEwCrABA3BrTKBh",
+    "sha256": "2d96848f3456a31886cdf656d210a27a4473cc515793cab012d9f2e1b81b13fa",
+    "size": 74496
+  },
+  {
+    "filename": "gagarin.mp3",
+    "source": "https://drive.google.com/uc?id=1Yv6B3BEMjjmkcK4ogcutyf6gR1QOl3kl",
+    "sha256": "b62d5c20edd732e2cd4542a882789c06b4d41833deb9e3c72b0e9a025ace6b4c",
+    "size": 95232
+  }
+]

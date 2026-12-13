@@ -1,0 +1,139 @@
+{
+  "dataset_sha256": "e931fe05878793e8da50fa50ad8e00925d13e4d0f6697812f98b992f88a08738",
+  "rows": 6,
+  "whisper_revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+  "qwen_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "trainable": "audio_adapter",
+  "criterion": "token-weighted training loss < 0.2",
+  "criterion_met": true,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 7.732696127535692
+    },
+    {
+      "epoch": 2,
+      "training_loss": 6.004521455337752
+    },
+    {
+      "epoch": 3,
+      "training_loss": 5.371077217272858
+    },
+    {
+      "epoch": 4,
+      "training_loss": 4.959325146319261
+    },
+    {
+      "epoch": 5,
+      "training_loss": 3.967360274115605
+    },
+    {
+      "epoch": 6,
+      "training_loss": 3.9464562401842715
+    },
+    {
+      "epoch": 7,
+      "training_loss": 3.7686639036705243
+    },
+    {
+      "epoch": 8,
+      "training_loss": 3.57972171591289
+    },
+    {
+      "epoch": 9,
+      "training_loss": 2.500444884620496
+    },
+    {
+      "epoch": 10,
+      "training_loss": 2.4369409119904932
+    },
+    {
+      "epoch": 11,
+      "training_loss": 1.6238406874350648
+    },
+    {
+      "epoch": 12,
+      "training_loss": 1.5784030235302982
+    },
+    {
+      "epoch": 13,
+      "training_loss": 1.11027339690212
+    },
+    {
+      "epoch": 14,
+      "training_loss": 0.7500119813050685
+    },
+    {
+      "epoch": 15,
+      "training_loss": 0.7104601955263695
+    },
+    {
+      "epoch": 16,
+      "training_loss": 0.7490305797294227
+    },
+    {
+      "epoch": 17,
+      "training_loss": 0.6864107631532642
+    },
+    {
+      "epoch": 18,
+      "training_loss": 0.3943669169032668
+    },
+    {
+      "epoch": 19,
+      "training_loss": 1.518533581845226
+    },
+    {
+      "epoch": 20,
+      "training_loss": 1.5762036691312054
+    },
+    {
+      "epoch": 21,
+      "training_loss": 0.796372121873263
+    },
+    {
+      "epoch": 22,
+      "training_loss": 0.28559797345104615
+    },
+    {
+      "epoch": 23,
+      "training_loss": 0.3800299732686097
+    },
+    {
+      "epoch": 24,
+      "training_loss": 0.305932275473519
+    },
+    {
+      "epoch": 25,
+      "training_loss": 0.10739526600331943
+    }
+  ],
+  "loss_projection": "causal_answer_positions_v1",
+  "initial_loss": 7.293237145267316,
+  "whisper_cache_format": "frozen-eval-hidden-state-cpu-v1",
+  "continuation": {
+    "baseline_epochs": 15,
+    "epoch_limit": 26,
+    "baseline_checkpoint_sha256": "0eb6c3d5e1d7ccc511e662faa9f400f927c7dc7efd5fd61fd124b5fd0057b7ed",
+    "baseline_adapter_sha256": "66e38eb5cc89f5f871b6ea5642d97613cea37bba657ea2359261b39142e52922"
+  },
+  "generation_on_training_examples": [
+    {
+      "question": "What did the person say about the game?",
+      "expected": "he would not resume the game until he should be prepared to play with them on more equal terms",
+      "generated": "he would not resume the game until he should be prepared to play with them on more equal terms"
+    },
+    {
+      "question": "What did the musketeers and their allies begin to deliberate?",
+      "expected": "set fire to the hotel",
+      "generated": "set fire to the hotel"
+    },
+    {
+      "question": "What did the person say about the proposal?",
+      "expected": "Not to accept the proposal.",
+      "generated": "Not to accept the proposal."
+    }
+  ],
+  "adapter_sha256": "91cf7aa6bd55bbd9c7d3d725fc35267b3ea0dd9ee4e13cf3b22e424bed4d7557",
+  "training_checkpoint_sha256": "1e28d3dd1fc29ffa185c843404e76928d5c3b536732662d91789844f97de84ed"
+}

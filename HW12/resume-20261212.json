@@ -1,0 +1,50 @@
+{
+  "checked_at": "2026-12-12T13:10:14.4513981+05:00",
+  "training": {
+    "launcher_pid": 25500,
+    "device": "cpu",
+    "threads": 1,
+    "resume_epoch": 18,
+    "identity_preserved": true,
+    "pid": 9404
+  },
+  "evaluation": {
+    "observed_answers": 550,
+    "launcher_pid": 6712,
+    "device": "cpu",
+    "threads": 6,
+    "previous_answers": 475,
+    "pid": 13196,
+    "thread_history": [
+      {
+        "threads": 1,
+        "from_answer": 1,
+        "through_answer": 475
+      },
+      {
+        "threads": 6,
+        "from_answer": 476,
+        "through_answer": 550
+      }
+    ],
+    "completed": true,
+    "projection_history": [
+      {
+        "through_answer": 54,
+        "from_answer": 1,
+        "mode": "full_vocabulary"
+      },
+      {
+        "through_answer": 550,
+        "from_answer": 55,
+        "mode": "last_token",
+        "parity_scope": "one gagarin_eng.mp3 example; equality for the full dataset across modes or thread counts is not established"
+      }
+    ]
+  },
+  "logical_processors": 12,
+  "available_memory_gib": 8.86,
+  "parallelism_profile": "Six CPU intra-op threads configured for evaluation continuation; isolated kernel measurements under concurrent load are in cpu-profile-20261212.json. End-to-end speedup was not measured. Training identity pins one CPU thread.",
+  "source_report_sha256": "e763865b1675928cbb92063ad7d4c3d04c35e9a0e486f4f025d53937c4d9a4ab",
+  "continuation_log_sha256": "d9babd9a6db20bf4b1f1ce073267b9e4d345253d01c856ecd028011814903c47"
+}

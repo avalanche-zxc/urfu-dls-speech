@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-01T00:08:28.320500+05:00",
+  "input": "gagarin_eng.mp3",
+  "audio_sha256": "2d96848f3456a31886cdf656d210a27a4473cc515793cab012d9f2e1b81b13fa",
+  "checkpoint_sha256": "10fcfc68a97c8bda4bd244652591198dd7f8c44b025789b0a6bbc0ed0398e785",
+  "max_option_probability_difference": 0.0,
+  "chosen": "A",
+  "probabilities": {
+    "full": {
+      "A": 0.3386017680168152,
+      "B": 0.12456463277339935,
+      "C": 0.2988150119781494,
+      "D": 0.14115022122859955
+    },
+    "last_token": {
+      "A": 0.3386017680168152,
+      "B": 0.12456463277339935,
+      "C": 0.2988150119781494,
+      "D": 0.14115022122859955
+    }
+  },
+  "cropped": false,
+  "cpu_threads": 1,
+  "observed_seconds": {
+    "full": 246.4755178000196,
+    "last_token": 211.72374380001565
+  },
+  "scope": "one saved waveform; sequential timings include preprocessing and warmup"
+}

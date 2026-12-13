@@ -1,0 +1,73 @@
+{
+  "files": {
+    "answer_token_loss.py": "8f9274cd14c6af709f1485e8d146b289bf85abf752d54cb3ad6eb9da9fb51ab1",
+    "audio_components.py": "9f35e16d70f83218c906e964fe603f13865f130bf5b33e45181d3f36c946a2a6",
+    "audio_data.py": "b7348b40fe2099cd5513c946be470aee107cbdc5892ce03a845ec5d8892e5af6",
+    "audio_model.py": "02296fe5e785fa1c41f0dcf2affa4a3d357ad1c8816c58bc0650402fb97d58a5",
+    "AudioLLM.ipynb": "7957ce1cda9695813264dbaa15fa9d3c57512ca350a53c1df72528899c1da106",
+    "build_audiollm_notebook.py": "0e4b4bdaefba0506dca443da742702b73fc2bff9819bbbfeeb7b1008f38c5ead",
+    "course-audio/gagarin.mp3": "b62d5c20edd732e2cd4542a882789c06b4d41833deb9e3c72b0e9a025ace6b4c",
+    "course-audio/gagarin_eng.mp3": "2d96848f3456a31886cdf656d210a27a4473cc515793cab012d9f2e1b81b13fa",
+    "course-audio-examples.json": "ccb3e481ef8c2d739b52e8e05825f0b27053b7befe848f73b833b5f18b5cff62",
+    "evaluate_course_model.py": "a0fa6d76359f1ee003cd68de854f0b9e6aa56a802a21b7490574bd6714f7f1ac",
+    "generate_qa.py": "03bf937871022c5db102992ca07dbe45594189b3fb5b31b5dd4e49b55c7a7825",
+    "generated-qa-reviewed-eight.json": "a74301ee00b46a9e8925c22ee4d37ef9ed6b0774958412e60ef00853bfb39a71",
+    "hw12_package.py": "71c8fa567d54b79cdb8d1e12eba94b96990faeb8ac7907a9b602be172cbd95b8",
+    "local_runtime.py": "6344fc81c1aff462f2c35b8277d15242b5ca66f7238c563bee7acd8d8a2d6d52",
+    "mmlu-psychology.json": "e763865b1675928cbb92063ad7d4c3d04c35e9a0e486f4f025d53937c4d9a4ab",
+    "mmlu-psychology.progress.sqlite": "20cb6e99f74164cb3054897da9e987bc8e438b45fc0c20c8c00831421c6ba66b",
+    "mmlu_model_loader.py": "43c8d39b9fbdca3b279b105328eccda698c0415ae5e8cdc9c06b77431dbce6c5",
+    "mmlu_progress.py": "69b8bb3580710ceb013229f3b6c818f8660df12c8298cecda2610c4f283aea36",
+    "mmlu_protocol.py": "fbcaf6b5bcf5de93508ce3cacae014cc605a2096504d3e581c897735a695a477",
+    "notebook-light-results.json": "4898046480c8e4dcfeb6c69349d861e5ade427f793d78c438685e86b70745cd7",
+    "overfit-baseline-result.json": "58d52e8ca4cb82ac54196bc38dfb30d9fea0ccdd8259c9b6999b58629ce98437",
+    "overfit-limit22-result.json": "9c718ff039545b4ac80f8179911123031546fecd56eec3e7d05de62cae5381f0",
+    "overfit-loss.png": "94f3dc6c1cee3c3941d32ac2afff353622bdb140c50b717cc757da92fe362d47",
+    "overfit-result.json": "72d1850d7839cbfc3cc169b01b77b8fdd51cd96a10067da99f770f971d17e379",
+    "overfit-resumable-progress.json": "6f44060de7eead34443d8e11975d80e470c10eef054309a62b5cd625d2240b11",
+    "overfit-reviewed-six.json": "e931fe05878793e8da50fa50ad8e00925d13e4d0f6697812f98b992f88a08738",
+    "overfit-whisper-cache-verification.json": "8c84ce2125bbf615b37c1641bc2bf933a0a3326052fc2538240cf61c491aeda7",
+    "overfit22-to26-resume-receipt.json": "9a43ee739ababf9e81ea566e7381947cbbbc7183690494620d20984eb611cfef",
+    "overfit_adapter.py": "66c4beee085e8e0b00f9515fbe0c43ed17bfeedf644e5756980cb652163cff33",
+    "package_local_paths.py": "745bed3caf0bb2e28cb40dd2d8b6997de4e2b909662f5c674564bb8ec519c255",
+    "prepare_qa_pool.py": "f1869df503e9c7fc2c40edd5ff8d8973cc56c68bc02df4bc9797ca2ff72db171",
+    "prepare_tokenizer.py": "29953b9a6be6fa104dcc7f776f2c53f0bf0bf0d96d5d0d98afaab23056695cf5",
+    "qa-pool-source.json": "7649fa15d69251dd66368b4f532800cd02133d85118cb0535058c923a61ddde0",
+    "qa-review-pool-final.json": "d81be54268d1145037d06d7b3b127343e4078303e0ae2ecc735f2a17076b9593",
+    "README.md": "da26d475a0d52b3008c2cf17a42f532ed9c99eaf6570c8adea72c5b6da1d93c8",
+    "real-last-token-parity.json": "fab70214b72172e96536233a2d83e79e0d7234b6fbb95c64ca9b09d2ea18ed54",
+    "requirements.txt": "3c1003c3a6f75d794962b9ef1928e5b75e2d936b8087040299055cfd2ae64729",
+    "resume-20261212.json": "0483af5b67287a58a042dc0dc4653f63a15db2095410072bf7cab95fbf038964",
+    "resume-evaluation-20261212.stdout.log": "d9babd9a6db20bf4b1f1ce073267b9e4d345253d01c856ecd028011814903c47",
+    "reviewed-audio-sha256.json": "c081be5876915596120a012e9f1c437dc15e22f64aad0d6fca6bed10c29fd5e6",
+    "tokenizer-source.json": "fdacc4f737f2f73f51899f0bf168733e829be68eb4c24af79ac06edcc7b0ca29"
+  },
+  "mmlu": {
+    "correct": 276,
+    "accuracy": 0.5018181818181818,
+    "truncated": 133,
+    "accuracy_above_04": true,
+    "accuracy_above_03": true,
+    "exact_pinned_source_verified": true
+  },
+  "overfit": {
+    "epochs": 25,
+    "epoch_limit": 26,
+    "final_loss": 0.10739526600331943,
+    "loss_below_02": true,
+    "whisper_cache_format": "frozen-eval-hidden-state-cpu-v1",
+    "training_checkpoint_sha256": "1e28d3dd1fc29ffa185c843404e76928d5c3b536732662d91789844f97de84ed",
+    "adapter_sha256": "91cf7aa6bd55bbd9c7d3d725fc35267b3ea0dd9ee4e13cf3b22e424bed4d7557",
+    "continuation": {
+      "baseline_epochs": 15,
+      "epoch_limit": 26,
+      "baseline_checkpoint_sha256": "0eb6c3d5e1d7ccc511e662faa9f400f927c7dc7efd5fd61fd124b5fd0057b7ed",
+      "baseline_adapter_sha256": "66e38eb5cc89f5f871b6ea5642d97613cea37bba657ea2359261b39142e52922"
+    },
+    "baseline_source_sha256": {
+      "overfit-result.json": "de5b23d89fcf32131a4f2382f17fd63aebb200ec5864ff52c7ad5e7028583c9e",
+      "overfit-resumable-progress.json": "d66b82c5aedc8d0d0072f239743423a289ea22e650c335ff71ca3729e1f128fb"
+    },
+    "checkpoint_identity_sha256": "928938b79cf9d825a5dab5b015db2351f984cea3f4abf6477f195542139c1f5f"
+  }
+}
